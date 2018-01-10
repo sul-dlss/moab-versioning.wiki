@@ -68,3 +68,5 @@ bj102hs9687
         ├── versionAdditions.xml
         └── versionInventory.xml
 ```
+
+Each digital object is stored in a separate filesystem directory named with the object ID.  The first version's data folder will usually contain the majority of the object's files. The data folder of subsequent versions will contain only files newly added to the object or modifications to files in an older version.
