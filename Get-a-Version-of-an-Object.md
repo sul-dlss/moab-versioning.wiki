@@ -6,7 +6,8 @@ Moab provides many functions to get the attributes of an object in the storage r
 
 ```ruby
 # Find the storage object for jq937jp0017
-storage_object = @storage_repository.find_storage_object(“jq937jp0017”)
+storage_repository = Moab::StorageRepository.new()
+storage_object = storage_repository.find_storage_object(“jq937jp0017”)
  
 # List all the versions of jq937jp0017
 version_list = storage_object.version_list
