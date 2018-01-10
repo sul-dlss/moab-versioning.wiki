@@ -11,11 +11,11 @@ storage_object = @storage_repository.find_storage_object(“jq937jp0017”)
 # List all the versions of jq937jp0017
 version_list = storage_object.version_list
  
-# Get the current versions of jq937jp0017
+# Get the current (latest) version of jq937jp0017
 current_storage_object_version = storage_object.current_version
  
 # Get the representation of the second version’s storage area
-storage_object_version_2 = storage_object. find_object_version(2)
+storage_object_version_2 = storage_object.find_object_version(2)
  
 # Reconstruct the second version of jq937jp0017 and package as a bag       
 storage_object.reconstruct_version(2, bag_dir)
