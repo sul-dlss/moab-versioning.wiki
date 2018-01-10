@@ -85,18 +85,11 @@ StorageRepository (represents entire storage repository)
 StorageServices (supports access to the repository and its objects, data and metadata)
 
 Bagger (utility for creating Bagit packages for ingest or dissemination)
+
+StorageObjectValidator (utility to validate that a given directory contains a well formed Moab object)
 ```
 
-### Version conceptual class hierarchy
-
-#### Version Metadata class hierarchy
-```
-VersionMetadata (descriptive information about all of a digital object's versions)
-└── VersionMetadataEntry (descriptive attributes for a version)
-    └── VersionMetadataEvent (timestamped event for a version)
-```
-
-### FileInventory conceptual class hierarchy
+### File Inventory Conceptual Class Hierarchy
 
 FileInventory is a structured container for recording information about a collection of related files.
 
@@ -113,6 +106,15 @@ FileInventory (container for recording information about a collection of related
     └── FileManifestation (snapshot of a file's filesystem characteristics)
         ├── FileSignature (file fixity information)
         └── FileInstance (filepath and timestamp of physical file, given a FileSignature)
+```
+
+### Version conceptual class hierarchy
+
+#### Version Metadata Conceptual Class Hierarchy
+```
+VersionMetadata (descriptive information about all of a digital object's versions)
+└── VersionMetadataEntry (descriptive attributes for a version)
+    └── VersionMetadataEvent (timestamped event for a version)
 ```
 
 ### SignatureCatalog Conceptual Class Hierarchy
