@@ -49,41 +49,22 @@ bj102hs9687
 │       ├── signatureCatalog.xml
 │       ├── versionAdditions.xml
 │       └── versionInventory.xml
-├── v0002
-│   ├── data
-│   │   └── metadata
-│   │       ├── contentMetadata.xml
-│   │       ├── embargoMetadata.xml
-│   │       ├── events.xml
-│   │       ├── identityMetadata.xml
-│   │       ├── provenanceMetadata.xml
-│   │       ├── relationshipMetadata.xml
-│   │       ├── rightsMetadata.xml
-│   │       ├── versionMetadata.xml
-│   │       └── workflows.xml
-│   └── manifests
-│       ├── fileInventoryDifference.xml
-│       ├── manifestInventory.xml
-│       ├── signatureCatalog.xml
-│       ├── versionAdditions.xml
-│       └── versionInventory.xml
-└── v0003
-    ├── data
-    │   └── metadata
-    │       ├── contentMetadata.xml
-    │       ├── descMetadata.xml
-    │       ├── embargoMetadata.xml
-    │       ├── events.xml
-    │       ├── identityMetadata.xml
-    │       ├── provenanceMetadata.xml
-    │       ├── rightsMetadata.xml
-    │       ├── technicalMetadata.xml
-    │       ├── versionMetadata.xml
-    │       └── workflows.xml
-    └── manifests
-        ├── fileInventoryDifference.xml
-        ├── manifestInventory.xml
-        ├── signatureCatalog.xml
-        ├── versionAdditions.xml
-        └── versionInventory.xml
+└── v0002
+    ├── data
+    │   └── metadata
+    │       ├── contentMetadata.xml
+    │       ├── embargoMetadata.xml
+    │       ├── events.xml
+    │       ├── identityMetadata.xml
+    │       ├── provenanceMetadata.xml
+    │       ├── relationshipMetadata.xml
+    │       ├── rightsMetadata.xml
+    │       ├── versionMetadata.xml
+    │       └── workflows.xml
+    └── manifests
+        ├── fileInventoryDifference.xml
+        ├── manifestInventory.xml
+        ├── signatureCatalog.xml
+        ├── versionAdditions.xml
+        └── versionInventory.xml
 ```
