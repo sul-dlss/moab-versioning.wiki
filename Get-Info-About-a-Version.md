@@ -5,7 +5,8 @@ These notes are shamelessly cribbed, with permission, from a UCSD doc "Using Moa
 Moab provides many functions to look at the details of a specific version of an object. The following are some examples of these functions:
 
 ```ruby
-storage_object = @storage_repository.find_storage_object(“jq937jp0017”)
+storage_repository = Moab::StorageRepository.new()
+storage_object = storage_repository.find_storage_object(“jq937jp0017”)
  
 # Get the representation of the second version’s storage area
 storage_object_version_2 = storage_object.find_object_version(2)
