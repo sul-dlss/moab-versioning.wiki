@@ -1,6 +1,6 @@
 # Moab Basics
 
-These are shamelessly cribbed, with permission, from a UCSD doc "Using Moab Versioning System for Chronopolis (Kai Lin - December 2016)  https://docs.google.com/document/d/14p3EMRHjoo_osOCRgwaIGCoACUr1yoZmSbJ0fXwGWAk/edit
+These are shamelessly cribbed, with permission, from a UCSD doc "Using Moab Versioning System for Chronopolis (Kai Lin - December 2016)" https://docs.google.com/document/d/14p3EMRHjoo_osOCRgwaIGCoACUr1yoZmSbJ0fXwGWAk
 
 ### Moab Design and Data Model
 
@@ -20,3 +20,70 @@ Each _**version**_ of an object in Moab has a unique sub-identifier using a "nat
     - _version additions_ lists which files were added to the object's catalog in a given version.
     - _file inventory differences_ shows the details of the changes that occurred between any two given versions.
 - Store each version's new or modified content files in a folder within the _version's_ home directory. 
+
+The Moab storage repository supports multiple root directories, which can be configured in the file `spec/spec_config.rb`.
+
+#### Typical Folder Structure
+
+Here is an example of the folders and files for an object 'bj102hs9687':
+
+```
+bj102hs9687
+├── v0001
+│   ├── data
+│   │   ├── content
+│   │   │   ├── eric-smith-dissertation-augmented.pdf
+│   │   │   └── eric-smith-dissertation.pdf
+│   │   └── metadata
+│   │       ├── contentMetadata.xml
+│   │       ├── descMetadata.xml
+│   │       ├── identityMetadata.xml
+│   │       ├── provenanceMetadata.xml
+│   │       ├── relationshipMetadata.xml
+│   │       ├── rightsMetadata.xml
+│   │       ├── technicalMetadata.xml
+│   │       └── versionMetadata.xml
+│   └── manifests
+│       ├── fileInventoryDifference.xml
+│       ├── manifestInventory.xml
+│       ├── signatureCatalog.xml
+│       ├── versionAdditions.xml
+│       └── versionInventory.xml
+├── v0002
+│   ├── data
+│   │   └── metadata
+│   │       ├── contentMetadata.xml
+│   │       ├── embargoMetadata.xml
+│   │       ├── events.xml
+│   │       ├── identityMetadata.xml
+│   │       ├── provenanceMetadata.xml
+│   │       ├── relationshipMetadata.xml
+│   │       ├── rightsMetadata.xml
+│   │       ├── versionMetadata.xml
+│   │       └── workflows.xml
+│   └── manifests
+│       ├── fileInventoryDifference.xml
+│       ├── manifestInventory.xml
+│       ├── signatureCatalog.xml
+│       ├── versionAdditions.xml
+│       └── versionInventory.xml
+└── v0003
+    ├── data
+    │   └── metadata
+    │       ├── contentMetadata.xml
+    │       ├── descMetadata.xml
+    │       ├── embargoMetadata.xml
+    │       ├── events.xml
+    │       ├── identityMetadata.xml
+    │       ├── provenanceMetadata.xml
+    │       ├── rightsMetadata.xml
+    │       ├── technicalMetadata.xml
+    │       ├── versionMetadata.xml
+    │       └── workflows.xml
+    └── manifests
+        ├── fileInventoryDifference.xml
+        ├── manifestInventory.xml
+        ├── signatureCatalog.xml
+        ├── versionAdditions.xml
+        └── versionInventory.xml
+```
