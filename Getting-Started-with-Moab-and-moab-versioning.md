@@ -132,3 +132,13 @@ SignatureCatalog (fixity information for all files in any version of a digital o
 └── SignatureCatalogEntry (storage information about a single file)
     └── FileSignature (file fixity information)
 ```
+
+### Differences Conceptual Class Hierarchy
+
+```
+FileInventoryDifference (compares two FileInventory instances based on file signatures and pathnames)
+└── FileGroupDifference (performs analysis and reports differences between two FileGroup objects of the same change type)
+    └── FileGroupDifferenceSubset (a set of file-level differences of a given change type)
+        └── FileInstanceDifference (differences between two files)
+            └── FileSignature (file fixity information)
+```
