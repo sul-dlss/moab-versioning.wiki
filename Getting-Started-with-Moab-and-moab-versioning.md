@@ -70,3 +70,17 @@ bj102hs9687
 ```
 
 Each digital object is stored in a separate filesystem directory named with the object ID.  The first version's data folder will usually contain the majority of the object's files. The data folder of subsequent versions will contain only files newly added to the object or modifications to files in an older version.
+
+### moab-versioning
+
+moab-versioning is a Ruby gem.  
+
+#### StorageRepository class hierarchy
+
+- **StorageRepository** (represents entire storage repository)
+    - **StorageObject** (storage location and ingest/dissemination methods for a specific digital object)
+        - **StorageObjectVersion** (storage info for a _version_ (subdir) of the digital object)
+            - **Bagger** (utility for creating Bagit packages for ingest or dissemination)
+    - **StorageServices** (supports access to the repository and its objects, data and metadata)
+
+
