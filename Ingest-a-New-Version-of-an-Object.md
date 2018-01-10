@@ -24,7 +24,7 @@ Comparing the new submission's manifest against the current content manifest for
 ### Example
 The following code tries to ingest a bag as a new version of the object jq937jp0017.
 
-``` 
+```ruby
 # Get the representation of the storage repository
 storage_repository = Moab::StorageRepository.new()
  
