@@ -75,36 +75,25 @@ Each digital object is stored in a separate filesystem directory named with the 
 
 moab-versioning is a Ruby gem.  
 
-### StorageRepository class hierarchy
+### Storage Conceptual Class Hierarchy
 
-- **StorageRepository** (represents entire storage repository)
-    - **StorageObject** (storage location and ingest/dissemination methods for a specific digital object)
-        - **StorageObjectVersion** (storage info for a _version_ (subdir) of the digital object)
-            - **Bagger** (utility for creating Bagit packages for ingest or dissemination)
-    - **StorageServices** (supports access to the repository and its objects, data and metadata)
+```
+StorageRepository (represents entire storage repository)
+└── StorageObject (storage location and ingest/dissemination methods for a specific digital object)
+    └── StorageObjectVersion (storage info for a version (subdir) of the digital object)
 
-### Version class hierarchy
+StorageServices (supports access to the repository and its objects, data and metadata)
+Bagger (utility for creating Bagit packages for ingest or dissemination)
+```
+
+### Version conceptual class hierarchy
 
 #### Version Metadata class hierarchy
 - **VersionMetadata** (descriptive information about all of a digital object's versions)
     - **VersionMetadataEntry** (descriptive attributes for a version)
         - **VersionMetadataEvent** (timestamped event for a version)
 
-### SignatureCatalog class hierarchy
-
-A digital object's Signature Catalog is an aggregation of the file inventories from all the digital object's versions. It has an entry for every file found in any of the versions, along with a record of the storage location that was used to preserve the file.  
-
-The SignatureCatalog may be used to 
-- compute the file differences between versions
-- reconstruct a version (with that version's FileInventory)
-- validate consistency between manifest files and storage
-
-Class hierarchy:
-- **SignatureCatalog** (fixity information for all files in any version of a digital object)
-    - **SignatureCatalogEntry** (storage information about a single file)
-        - **FileSignature** (file fixity information)
-
-### FileInventory class hierarchy
+### FileInventory conceptual class hierarchy
 
 # A structured container for recording information about a collection of related files.
   #
@@ -137,3 +126,19 @@ Class hierarchy:
   #       * {FileSignature} [1] = file fixity information
   #       * {FileInstance} [1..*] = filepath and timestamp of any physical file having that signature
 
+
+### SignatureCatalog Conceptual Class Hierarchy
+
+A digital object's Signature Catalog is an aggregation of the file inventories from all the digital object's versions. It has an entry for every file found in any of the versions, along with a record of the storage location that was used to preserve the file.  
+
+The SignatureCatalog may be used to 
+- compute the file differences between versions
+- reconstruct a version (with that version's FileInventory)
+- validate consistency between manifest files and storage
+
+Class hierarchy:
+```
+SignatureCatalog (fixity information for all files in any version of a digital object)
+└── SignatureCatalogEntry (storage information about a single file)
+    └── FileSignature (file fixity information)
+```
