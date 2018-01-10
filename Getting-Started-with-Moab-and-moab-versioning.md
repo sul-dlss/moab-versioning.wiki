@@ -83,49 +83,37 @@ StorageRepository (represents entire storage repository)
     └── StorageObjectVersion (storage info for a version (subdir) of the digital object)
 
 StorageServices (supports access to the repository and its objects, data and metadata)
+
 Bagger (utility for creating Bagit packages for ingest or dissemination)
 ```
 
 ### Version conceptual class hierarchy
 
 #### Version Metadata class hierarchy
-- **VersionMetadata** (descriptive information about all of a digital object's versions)
-    - **VersionMetadataEntry** (descriptive attributes for a version)
-        - **VersionMetadataEvent** (timestamped event for a version)
+```
+VersionMetadata (descriptive information about all of a digital object's versions)
+└── VersionMetadataEntry (descriptive attributes for a version)
+    └── VersionMetadataEvent (timestamped event for a version)
+```
 
 ### FileInventory conceptual class hierarchy
 
-# A structured container for recording information about a collection of related files.
-  #
-  # The <b>scope</b> of the file collection depends on inventory type:
-  # * <i>version</i> = full set of data files comprising a digital object's version
-  # * <i>additions</i> = subset of data files that were newly added in the specified version
-  # * <i>manifests</i> = the fixity data for manifest files in the version's root folder
-  # * <i>directory</i> = set of files that were harvested from a filesystem directory
-  #
-  # The inventory contains one or more {FileGroup} subsets, which are most commonly used
-  # to provide segregation of digital object version's <i>content</i> and <i>metadata</i> files.
-  # Each group contains one or more {FileManifestation} entities,
-  # each of which represents a point-in-time snapshot of a given file's filesystem characteristics.
-  # The fixity data for a file is stored in a {FileSignature} element,
-  # while the filename and modification data are stored in one or more {FileInstance} elements.
-  # (Copies of a given file may be present in multiple locations in a collection)
-  #
-  # ====Data Model
-  # * <b>{FileInventory} = container for recording information about a collection of related files</b>
-  #   * {FileGroup} [1..*] = subset allow segregation of content and metadata files
-  #     * {FileManifestation} [1..*] = snapshot of a file's filesystem characteristics
-  #       * {FileSignature} [1] = file fixity information
-  #       * {FileInstance} [1..*] = filepath and timestamp of any physical file having that signature
+FileInventory is a structured container for recording information about a collection of related files.
 
-
-
- {FileInventory} = container for recording information about a collection of related files
-  #   * {FileGroup} [1..*] = subset allow segregation of content and metadata files.
-  #     * <b>{FileManifestation} [1..*] = snapshot of a file's filesystem characteristics</b>
-  #       * {FileSignature} [1] = file fixity information
-  #       * {FileInstance} [1..*] = filepath and timestamp of any physical file having that signature
-
+The _scope_ of the file collection depends on the inventory type:
+- version: full set of data files comprising a digital object's version
+- additions: subset of data files that were newly added in the specified version
+- manifests: fixity data for manifest files in the version's root folder
+- directory: set of files that were harvested from a filesystem directory
+ 
+Class hierarchy:
+```
+FileInventory (container for recording information about a collection of related files)
+└── FileGroup (container for subset of files - allows segregation of content and metadata files)
+    └── FileManifestation (snapshot of a file's filesystem characteristics)
+        ├── FileSignature (file fixity information)
+        └── FileInstance (filepath and timestamp of physical file, given a FileSignature)
+```
 
 ### SignatureCatalog Conceptual Class Hierarchy
 
