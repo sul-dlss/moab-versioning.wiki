@@ -2,7 +2,7 @@ These notes are shamelessly cribbed, with permission, from a UCSD doc "Using Moa
 
 # Commonly Used Functions - StorageService
 
-The StorageService class makes available some of the most commonly used functions.  The following lists some of these functions:
+The StorageService class makes available some of the most commonly used functions.  Here are some of these functions:
  
 ```ruby
 # Get the current version of an object
