@@ -1,6 +1,4 @@
-It may be helpful to understand the class relationships in moab-versioning.  
-
-# Storage Conceptual Class Relationships
+# Storage Class Relationships
 
 ```
 StorageRepository (represents entire storage repository)
@@ -14,7 +12,7 @@ Bagger (utility for creating Bagit packages for ingest or dissemination)
 StorageObjectValidator (utility to validate that a given directory contains a well formed Moab object)
 ```
 
-# File Collection Conceptual Class Relationships
+# File and File Collection Class Relationships
 
 FileInventory is a structured container for recording information about a collection of related files.
 
@@ -33,7 +31,7 @@ FileInventory (container for recording information about a collection of related
         └── FileInstance [1..*] (filepath and timestamp of physical file, given a FileSignature)
 ```
 
-# SignatureCatalog Conceptual Class Relationships
+# SignatureCatalog Class Relationships
 
 A digital object's Signature Catalog is an aggregation of the file inventories from all the digital object's versions. It has an entry for every file found in any of the versions, along with a record of the storage location that was used to preserve the file.  
 
@@ -49,14 +47,14 @@ SignatureCatalog (fixity information for all files in any version of a digital o
     └── FileSignature [1] (file fixity information)
 ```
 
-# Version Metadata Conceptual Class Relationships
+# Version Metadata Class Relationships
 ```
 VersionMetadata (descriptive information about all of a digital object's versions)
 └── VersionMetadataEntry [1..*] (descriptive attributes for a version)
     └── VersionMetadataEvent [1..*] (timestamped event for a version)
 ```
 
-# Differences Conceptual Class Relationships
+# File Differences Class Relationships
 
 ```
 FileInventoryDifference (compares two FileInventory instances based on file signatures and pathnames)
