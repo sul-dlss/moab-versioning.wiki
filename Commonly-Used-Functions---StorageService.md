@@ -6,28 +6,28 @@ The StorageService class makes available some of the most commonly used function
  
 ```ruby
 # Get the current version of an object
-version_number = Moab::StorageService.current_version(“jq937jp0017”)
+version_number = Moab::StorageServices.current_version(“jq937jp0017”)
  
 # Get the representation of a digital object's storage directory
-storage_object = Moab::StorageService.find_storage_object(“jq937jp0017”)
+storage_object = Moab::StorageServices.find_storage_object(“jq937jp0017”)
     
 # Get the location of the storage object
-path = Moab::StorageService.object_path(“jq937jp0017”)
+path = Moab::StorageServices.object_path(“jq937jp0017”)
  
 # Get the location of the storage object version
-path = Moab::StorageService.object_version_path(“jq937jp0017”, 2)
+path = Moab::StorageServices.object_version_path(“jq937jp0017”, 2)
  
 # Retrieve a file from the storage object version
-path = Moab::StorageService.retrieve_file(“content”, “page2.jpg”, “jq937jp0017”, 2)
+path = Moab::StorageServices.retrieve_file(“content”, “page2.jpg”, “jq937jp0017”, 2)
  
 # Return the file inventory for the specified object version
-file inventory = Moab::StorageService.retrieve_file_group(“content”, “jq937jp0017”, 2)
+file inventory = Moab::StorageServices.retrieve_file_group(“content”, “jq937jp0017”, 2)
 
 # Retrieve the signature of a file
-file_signtaure = Moab::StorageService.retrieve_file_signtaure(“content”, “page2.jpg”, “jq937jp0017”, 2)
+file_signtaure = Moab::StorageServices.retrieve_file_signtaure(“content”, “page2.jpg”, “jq937jp0017”, 2)
  
 # Retrieve a file using signature
-path = Moab::StorageService.retrieve_file_using_signature(“content”, file_signtaure, “jq937jp0017”, 2)
+path = Moab::StorageServices.retrieve_file_using_signature(“content”, file_signtaure, “jq937jp0017”, 2)
  
 # Get the difference report between the version 1 and 3
-file_inventory_diff = Moab::StorageService.version_difference(“jq937jp0017”, 1, 3)
+file_inventory_diff = Moab::StorageServices.version_difference(“jq937jp0017”, 1, 3)
