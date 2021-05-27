@@ -1,12 +1,14 @@
 This is a quick-ish walkthrough of the Moab validation code, from higher level moab-versioning methods to the actual checksum calculation calls.  (accurate as of 2021-05-21)
 
-## moab-versioning README.md script
+## Script for validating a random Moab
 
-### script for validating a random moab not necessarily in pres cat or on prod/stage/qa storage roots, using just the moab-versioning gem and rails console
+Below is the script to validate a Moab from the README.  Note that it can be used for any Moab anywhere as long as the configuration can point to the correct location.
 
-https://github.com/sul-dlss/moab-versioning/blob/1130870c84a6350f80d0140f1d686bd0f452c78b/README.md#soup-to-nuts-example-of-validating-a-druid-at-stanford
+It only requires the moab-versioning gem and rails console
 
-Soup to Nuts Example of validating a Druid at Stanford
+https://github.com/sul-dlss/moab-versioning/blob/main/README.md#soup-to-nuts-example-of-validating-a-druid-at-stanford
+
+### Soup to Nuts Example of validating a Druid at Stanford (from README)
 
 Usage: 
 - Copy the script below to a box with Ruby installed.
