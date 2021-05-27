@@ -74,7 +74,7 @@ moab.version_list.each do |ver|
 end
 ```
 
-### walk-through of what the script calls:
+## Walk-Through of Validation Code Called by the Script
 
 #### `StorageObjectValidator#validation_errors` (detect structural, file layout, expected file/directory, etc errors for the moab as a whole)
 
