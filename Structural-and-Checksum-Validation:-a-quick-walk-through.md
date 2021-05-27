@@ -1,6 +1,4 @@
-# Moab Validation: a quick-ish walkthrough of the code, from higher level moab-versioning methods, to the actual checksum calculation calls
-
-accurate as of 2021-05-21
+This is a quick-ish walkthrough of the Moab validation code, from higher level moab-versioning methods to the actual checksum calculation calls.  (accurate as of 2021-05-21)
 
 ## moab-versioning README.md script
 
